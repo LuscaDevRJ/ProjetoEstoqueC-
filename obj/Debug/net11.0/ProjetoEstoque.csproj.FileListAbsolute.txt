@@ -1,0 +1,16 @@
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\bin\Debug\net11.0\ProjetoEstoque.exe
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\bin\Debug\net11.0\ProjetoEstoque.deps.json
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\bin\Debug\net11.0\ProjetoEstoque.runtimeconfig.json
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\bin\Debug\net11.0\ProjetoEstoque.runtimeconfig.dev.json
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\bin\Debug\net11.0\ProjetoEstoque.dll
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\bin\Debug\net11.0\ProjetoEstoque.pdb
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\ProjetoEstoque.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\ProjetoEstoque.AssemblyInfoInputs.cache
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\ProjetoEstoque.AssemblyInfo.cs
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\ProjetoEstoque.csproj.CoreCompileInputs.cache
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\ProjetoEstoque.dll
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\refint\ProjetoEstoque.dll
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\ProjetoEstoque.pdb
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\ProjetoEstoque.genruntimeconfig.cache
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\ref\ProjetoEstoque.dll
+C:\Users\Lucas-InovaFarma\Desktop\C#_ESTUDOS\ProjetoEstoque\obj\Debug\net11.0\ProjetoE.534E61DA.Up2Date
